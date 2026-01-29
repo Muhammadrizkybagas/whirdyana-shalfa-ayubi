@@ -1,0 +1,302 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    color: #333;
+}
+
+.shortcut{
+    border-radius: 100px;
+}
+
+::selection{
+    color: #ffffff;
+    background-color: #db2777;
+}
+
+.text-pink { color: #ec4899 !important; }
+.bg-pink { background-color: #ec4899 !important; }
+.bg-pink-light { background-color: #fff5f7 !important; }
+.text-pink-light { color: #f9a8d4 !important; }
+
+.btn-pink {
+    background-color: #ec4899;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+}
+.btn-pink:hover {
+    background-color: #db2777;
+    color: white;
+}
+.btn-outline-pink {
+    border: 2px solid #ec4899;
+    color: #ec4899;
+    padding: 12px 30px;
+    font-weight: 600;
+}
+.btn-outline-pink:hover {
+    background-color: #fff5f7;
+    color: #ec4899;
+    border-color: #ec4899;
+}
+
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(135deg, #fff5f7 0%, #ffffff 100%);
+}
+
+.section-title {
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #ec4899;
+}
+
+.profile-frame {
+    width: 250px;
+    height: 330px;
+    background-color: #fff5f7;
+    border-radius: 20px;
+    box-shadow: 15px 15px 0px #f9a8d4;
+    overflow: hidden;
+    transform: rotate(3deg);
+    transition: 0.5s;
+}
+.profile-frame:hover {
+    transform: rotate(0deg);
+}
+.placeholder-img { height: 100%; width: 100%; }
+
+.about-desc{
+    text-align: justify;
+}
+
+.skill-card {
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 3rem rgba(236, 72, 153, 0.15) !important;
+}
+
+.page-link {
+    color: #ec4899;
+    border: none;
+    margin: 0 5px;
+    border-radius: 8px !important;
+    font-weight: 600;
+}
+
+.page-link:hover {
+    background-color: #fff5f7;
+    color: #db2777;
+}
+
+.page-item.active .page-link {
+    background-color: #ec4899;
+    border-color: #ec4899;
+    color: white;
+}
+
+.page-item.disabled .page-link {
+    background-color: transparent;
+    color: #f9a8d4;
+}
+
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(236, 72, 153, 0.9);
+    opacity: 0;
+    transition: 0.3s;
+}
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+.border-dashed { border: 2px dashed #f9a8d4; }
+.cursor-pointer { cursor: pointer; }
+
+/* certificate */
+.cert-page-content {
+    display: none;
+    animation: fadeIn 0.4s ease-out;
+}
+
+#p1:checked ~ #content-page-1 { display: block; }
+#p2:checked ~ #content-page-2 { display: block; }
+
+.page-btn {
+    width: 40px;
+    height: 40px;
+    background: white;
+    color: #ec4899;
+    border: 1px solid #f9a8d4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#p1:checked ~ .custom-pagination label[for="p1"],
+#p2:checked ~ .custom-pagination label[for="p2"] {
+    background: #ec4899;
+    color: white;
+    border-color: #ec4899;
+    box-shadow: 0 4px 10px rgba(236, 72, 153, 0.3);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.cert-img-container {
+    position: relative;
+    height: 220px;
+}
+.cert-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.cert-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(236, 72, 153, 0.7);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; transition: 0.3s; cursor: pointer;
+}
+.cert-card:hover .cert-overlay { opacity: 1; }
+
+/* Footer Styling */
+.footer-section {
+    background-color: #fff; /* Latar putih agar bersih */
+    border-top: 1px solid #fce7f3; /* Garis pink tipis di atas */
+}
+
+.text-pink { color: #ec4899 !important; }
+
+.small-title {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Social Icons */
+.social-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #fff5f7;
+    color: #ec4899;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 20px;
+}
+
+.social-icon:hover {
+    background-color: #ec4899;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(236, 72, 153, 0.3);
+}
+
+/* Portfolio Card Enhancements */
+.portfolio-card {
+    height: 350px; /* Atur tinggi yang konsisten */
+    border: none;
+    cursor: pointer;
+}
+
+.portfolio-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Memastikan gambar memenuhi area tanpa gepeng */
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(236, 72, 153, 0.85), rgba(190, 24, 93, 0.95));
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease;
+    backdrop-filter: blur(4px); /* Efek blur kaca yang modern */
+}
+
+/* Hover Effects */
+.portfolio-card:hover .portfolio-img {
+    transform: scale(1.1);
+}
+
+.portfolio-card:hover .portfolio-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+.portfolio-overlay h4 {
+    transform: translateY(20px);
+    transition: all 0.4s ease 0.1s;
+}
+
+.portfolio-card:hover .portfolio-overlay h4 {
+    transform: translateY(0);
+}
+
+.portfolio-overlay .btn {
+    transform: translateY(20px);
+    transition: all 0.4s ease 0.2s;
+}
+
+.portfolio-card:hover .portfolio-overlay .btn {
+    transform: translateY(0);
+}
+
+/* Footer Links */
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #6c757d;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ec4899;
+    padding-left: 5px;
+}
+
+/* Contact Info Icon */
+.info-icon {
+    width: 32px;
+    height: 32px;
+    background-color: #fff;
+    border: 1px solid #fce7f3;
+    color: #ec4899;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 16px;
+}
